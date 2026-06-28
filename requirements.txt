@@ -1,0 +1,3 @@
+# Zero runtime dependencies — JWT (HS256), rate limiting, inspection, and the
+# MCP server are all implemented from scratch on the standard library.
+#   pip install pytest   # to run tests
